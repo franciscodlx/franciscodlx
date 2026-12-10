@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+  <title id="t">Francisco De La Cruz</title>
+  <desc id="d">Tech Lead · Senior Full Stack &amp; AI Engineer</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#05060f"/>
+      <stop offset="0.5" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#eef0ff" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <style>
+    .title { font: 700 54px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #eef0ff; }
+    .sub { font: 500 20px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; fill: #a5f3fc; letter-spacing: 1px; }
+    .wave1 { animation: drift 9s ease-in-out infinite alternate; }
+    .wave2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .wave1, .wave2, .blink { animation: none; } }
+  </style>
+  <rect width="1200" height="240" rx="18" fill="url(#g)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#grid)"/>
+  <g class="wave1">
+    <path d="M0 190 C150 160 300 220 450 190 S750 160 900 190 S1200 220 1350 190 V240 H0Z" fill="url(#w)"/>
+  </g>
+  <g class="wave2">
+    <path d="M0 205 C200 185 350 235 550 205 S850 180 1050 205 S1250 230 1350 205 V240 H0Z" fill="#05060f" fill-opacity="0.55"/>
+  </g>
+  <g>
+    <text x="600" y="108" text-anchor="middle" class="title">Francisco De La Cruz</text>
+    <text x="600" y="150" text-anchor="middle" class="sub">Tech Lead · Senior Full Stack &amp; AI Engineer<tspan class="blink" fill="#22d3ee">_</tspan></text>
+  </g>
+</svg>

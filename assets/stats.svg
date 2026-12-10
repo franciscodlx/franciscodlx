@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-label="Contribuciones (último año): 267, Commits (último año): 227, Pull requests: 23, Repositorios públicos: 36, Lenguajes en uso: 22">
+<style>
+  .t{font:600 17px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#22d3ee}
+  .l{font:400 13.5px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#eef0ff}
+  .v{font:700 13.5px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#eef0ff}
+  .s{font:400 11px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#8b93b8}
+</style>
+<rect x="0.5" y="0.5" width="439" height="199" rx="10" fill="#05060f" stroke="#1e2440"/>
+<text x="24" y="36" class="t">Estadísticas de GitHub</text>
+<g><text x="24" y="68" class="l">🔥  Contribuciones (último año)</text><text x="416" y="68" text-anchor="end" class="v">267</text></g>
+<g><text x="24" y="92" class="l">🔨  Commits (último año)</text><text x="416" y="92" text-anchor="end" class="v">227</text></g>
+<g><text x="24" y="116" class="l">🔀  Pull requests</text><text x="416" y="116" text-anchor="end" class="v">23</text></g>
+<g><text x="24" y="140" class="l">📦  Repositorios públicos</text><text x="416" y="140" text-anchor="end" class="v">36</text></g>
+<g><text x="24" y="164" class="l">🧩  Lenguajes en uso</text><text x="416" y="164" text-anchor="end" class="v">22</text></g>
+<text x="24" y="188" class="s">Actualizado 2026-12-10</text>
+</svg>

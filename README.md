@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:05060f,50:0e7490,100:22d3ee&text=Francisco%20De%20La%20Cruz&fontColor=eef0ff&fontSize=46&fontAlignY=36&desc=Tech%20Lead%20%C2%B7%20Senior%20Full%20Stack%20%26%20AI%20Engineer&descSize=17&descAlignY=58&animation=fadeIn" alt="Francisco De La Cruz — Tech Lead · Senior Full Stack & AI Engineer" width="100%" />
+<img src="./assets/header.svg" alt="Francisco De La Cruz — Tech Lead · Senior Full Stack &amp; AI Engineer" width="100%" />
 
 <a href="https://franciscodlx.dev">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Agentes+con+herramientas+%C2%B7+MCP+%C2%B7+RAG;Rust+%C2%B7+TypeScript+%C2%B7+Laravel+%C2%B7+React+Native;OpenTofu+%C2%B7+OpenTelemetry+%C2%B7+AWS+%C2%B7+Azure+%C2%B7+GCP;10%2B+a%C3%B1os+construyendo+productos+web+y+m%C3%B3viles" alt="Agentes con herramientas · MCP · RAG — Rust · TypeScript · Laravel · React Native" />
@@ -158,8 +158,8 @@ const francisco = {
 ## 📊 Actividad
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=franciscodlx&show_icons=true&hide_border=true&bg_color=05060f&title_color=22d3ee&icon_color=22d3ee&text_color=eef0ff&count_private=true" alt="Estadísticas de GitHub de franciscodlx" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=franciscodlx&layout=compact&hide_border=true&bg_color=05060f&title_color=22d3ee&text_color=eef0ff&langs_count=8" alt="Lenguajes más usados de franciscodlx" />
+  <img src="./assets/stats.svg" alt="Estadísticas de GitHub de franciscodlx" width="49%" />
+  <img src="./assets/top-langs.svg" alt="Lenguajes más usados de franciscodlx" width="49%" />
 </div>
 
 ---
@@ -174,6 +174,6 @@ Roles **Tech Lead / Senior Full Stack**, proyectos **freelance de punta a punta*
 
 <sub>🇺🇸 Tech Lead & Senior Full Stack / AI Engineer from Mexico City · 10+ years · open to remote roles — full profile in English at <a href="https://franciscodlx.dev/en">franciscodlx.dev/en</a></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:22d3ee,50:0e7490,100:05060f" alt="" width="100%" />
+<img src="./assets/footer.svg" alt="" width="100%" />
 
 </div>
