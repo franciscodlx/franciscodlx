@@ -31,8 +31,8 @@ Hoy la IA es parte central de cómo construyo: **agentes con herramientas (MCP, 
 const francisco = {
   role: ["Tech Lead", "Senior Full Stack", "AI Engineer"],
   now: "Tech Lead / AI Engineer @ Ansira · Software & AI Engineer @ Helm de México",
-  building: ["agentes con MCP", "RAG + GraphRAG", "infra en Rust", "apps móviles con IA"],
-  shipping: { npm: 37, githubProjects: 19, hackathonAppsLive: 4 },
+  building: ["agentes con MCP", "agentes de voz", "RAG + GraphRAG", "infra en Rust", "apps móviles con IA"],
+  shipping: { npm: 37, githubProjects: 20, hackathonAppsLive: 5 },
   motto: "Ingeniería sólida + IA = impacto medible en el negocio",
 };
 ```
@@ -60,6 +60,7 @@ const francisco = {
 | 🔎 [**Hybrid RAG**](https://github.com/franciscodlx/hybrid-rag) | BM25 + pgvector HNSW fusionados con RRF; Claude responde solo con evidencia y cita la fuente. | `Laravel 13` `pgvector` |
 | 🧰 [**Muse MCP Agent**](https://github.com/franciscodlx/muse-mcp-agent) | Agente con bucle agéntico propio y servidor MCP: 7 herramientas tipadas, stdio + Streamable HTTP y aprobación humana por riesgo. | `TypeScript` `MCP` |
 | 🎙️ [**Voice Agent**](https://github.com/franciscodlx/voice-agent) | Agente de voz en tiempo real (< 1 s voz a voz) con interrupciones naturales, herramientas por MCP y lentes Ray-Ban Meta. | `WebRTC` `LiveKit` `MCP` |
+| 📞 **Hablo** · 🚧 *en construcción* | Le dices en tu idioma qué necesitas y **hace la llamada por ti** (clínica, casero, escuela): arma la misión, te la lee y solo llama tras tu «sí»; en la llamada se presenta como IA y te devuelve el resultado en tu idioma. Español, inglés, portugués y francés. | `Twilio ConversationRelay` `Meta Muse` `TypeScript` |
 
 ## ☁️ Backend, cloud y plataforma
 
@@ -73,12 +74,12 @@ const francisco = {
 
 <div align="center">
 
-| [**Arranca**](https://arranca.franciscodlx.dev) | [**Prende**](https://prende.franciscodlx.dev) | [**Cuadra**](https://cuadra.franciscodlx.dev) | [**Telón**](https://telon.franciscodlx.dev) |
-|:---:|:---:|:---:|:---:|
-| 🧾 El anticipo CoDi arranca el trabajo y la cuadrilla | 🔌 Pagas y la máquina se enciende sola | 🍽️ Cuentas compartidas, cupos y facturas que se concilian | 🎭 El público vota pagando y la IA escribe la historia |
-| [código](https://github.com/franciscodlx/arranca) | [código](https://github.com/franciscodlx/prende) | [código](https://github.com/franciscodlx/cuadra) | [código](https://github.com/franciscodlx/telon) |
+| [**Mandado**](https://mandado.franciscodlx.dev) | [**Arranca**](https://arranca.franciscodlx.dev) | [**Prende**](https://prende.franciscodlx.dev) | [**Cuadra**](https://cuadra.franciscodlx.dev) | [**Telón**](https://telon.franciscodlx.dev) |
+|:---:|:---:|:---:|:---:|:---:|
+| 🛵 Pides por WhatsApp (texto, nota de voz o foto de tu lista) y el cobro CoDi llega al mismo número | 🧾 El anticipo CoDi arranca el trabajo y la cuadrilla | 🔌 Pagas y la máquina se enciende sola | 🍽️ Cuentas compartidas, cupos y facturas que se concilian | 🎭 El público vota pagando y la IA escribe la historia |
+| [código](https://github.com/franciscodlx/mandado) | [código](https://github.com/franciscodlx/arranca) | [código](https://github.com/franciscodlx/prende) | [código](https://github.com/franciscodlx/cuadra) | [código](https://github.com/franciscodlx/telon) |
 
-<sub>Las cuatro confirman cada pago en el servidor, lo cumplen una sola vez aunque el banco avise varias veces y pasan WCAG 2.2 AA.</sub>
+<sub>Todas confirman cada pago en el servidor, lo cumplen una sola vez aunque el banco avise varias veces y pasan WCAG 2.2 AA.</sub>
 
 </div>
 
