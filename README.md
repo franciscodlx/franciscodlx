@@ -32,7 +32,8 @@ const francisco = {
   role: ["Tech Lead", "Senior Full Stack", "AI Engineer"],
   now: "Tech Lead / AI Engineer @ Ansira · Software & AI Engineer @ Helm de México",
   building: ["agentes con MCP", "agentes de voz", "RAG + GraphRAG", "infra en Rust", "apps móviles con IA"],
-  shipping: { npm: 37, githubProjects: 20, hackathonAppsLive: 5 },
+  shipping: { npm: 37, githubProjects: 23, hackathonAppsLive: 6 },
+  hackathons: { "Hackatón México (Pey)": "Top 100 🏅", Codegeist: "Day Zero", Twilio: "Hablo", "Open Agentic Web": "Lazo" },
   motto: "Ingeniería sólida + IA = impacto medible en el negocio",
 };
 ```
@@ -60,7 +61,6 @@ const francisco = {
 | 🔎 [**Hybrid RAG**](https://github.com/franciscodlx/hybrid-rag) | BM25 + pgvector HNSW fusionados con RRF; Claude responde solo con evidencia y cita la fuente. | `Laravel 13` `pgvector` |
 | 🧰 [**Muse MCP Agent**](https://github.com/franciscodlx/muse-mcp-agent) | Agente con bucle agéntico propio y servidor MCP: 7 herramientas tipadas, stdio + Streamable HTTP y aprobación humana por riesgo. | `TypeScript` `MCP` |
 | 🎙️ [**Voice Agent**](https://github.com/franciscodlx/voice-agent) | Agente de voz en tiempo real (< 1 s voz a voz) con interrupciones naturales, herramientas por MCP y lentes Ray-Ban Meta. | `WebRTC` `LiveKit` `MCP` |
-| 📞 **Hablo** · 🚧 *en construcción* | Le dices en tu idioma qué necesitas y **hace la llamada por ti** (clínica, casero, escuela): arma la misión, te la lee y solo llama tras tu «sí»; en la llamada se presenta como IA y te devuelve el resultado en tu idioma. Español, inglés, portugués y francés. | `Twilio ConversationRelay` `Meta Muse` `TypeScript` |
 
 ## ☁️ Backend, cloud y plataforma
 
@@ -70,11 +70,20 @@ const francisco = {
 | 🌩️ [**Cloud Starter**](https://github.com/franciscodlx/cloud-starter) | Servicio hexagonal que despliega igual a AWS ECS Fargate y Azure Container Apps, con SBOM, SLSA, cosign, SonarQube y OTel. | `OpenTofu` `AWS` `Azure` |
 | 💳 [**Gesto Pago API**](https://github.com/franciscodlx/gestopago-api) | API de pagos y recargas con puertos y adaptadores, compatible con clientes existentes: 86 tests, ~95 % de cobertura, OpenAPI 3.1. | `Laravel 13` `PostgreSQL` |
 
-## 🏆 Hackatón México 2026 · pagos CoDi en vivo
+## 🏆 Hackatones
+
+### 🏅 Hackatón México 2026 · Pey + CoDi — **Top 100** con Mandado
+
+Construí cinco apps de pagos CoDi sobre la API de Pey, todas en vivo y con código abierto. **Mandado quedó en el Top 100** del Hackatón México.
+
+> ¡Felicidades! Tu proyecto **Mandado — pides por WhatsApp como hablas y pagas con CoDi al mismo número** quedó en el **Top 100** de Hackatón México.
+> — *Equipo de Pey*
+
+<a href="https://drive.google.com/file/d/1NqZPl__AL-mGuSzNCeQZOQjZ9mTjDhyP/view?usp=sharing"><img src="https://img.shields.io/badge/Ver_reconocimiento-Top_100_·_Hackatón_México-22d3ee?style=for-the-badge&logo=googledrive&logoColor=05060f&labelColor=05060f" alt="Ver reconocimiento: Top 100 del Hackatón México" /></a>
 
 <div align="center">
 
-| [**Mandado**](https://mandado.franciscodlx.dev) | [**Arranca**](https://arranca.franciscodlx.dev) | [**Prende**](https://prende.franciscodlx.dev) | [**Cuadra**](https://cuadra.franciscodlx.dev) | [**Telón**](https://telon.franciscodlx.dev) |
+| [**Mandado**](https://mandado.franciscodlx.dev) 🏅 | [**Arranca**](https://arranca.franciscodlx.dev) | [**Prende**](https://prende.franciscodlx.dev) | [**Cuadra**](https://cuadra.franciscodlx.dev) | [**Telón**](https://telon.franciscodlx.dev) |
 |:---:|:---:|:---:|:---:|:---:|
 | 🛵 Pides por WhatsApp (texto, nota de voz o foto de tu lista) y el cobro CoDi llega al mismo número | 🧾 El anticipo CoDi arranca el trabajo y la cuadrilla | 🔌 Pagas y la máquina se enciende sola | 🍽️ Cuentas compartidas, cupos y facturas que se concilian | 🎭 El público vota pagando y la IA escribe la historia |
 | [código](https://github.com/franciscodlx/mandado) | [código](https://github.com/franciscodlx/arranca) | [código](https://github.com/franciscodlx/prende) | [código](https://github.com/franciscodlx/cuadra) | [código](https://github.com/franciscodlx/telon) |
@@ -82,6 +91,14 @@ const francisco = {
 <sub>Todas confirman cada pago en el servidor, lo cumplen una sola vez aunque el banco avise varias veces y pasan WCAG 2.2 AA.</sub>
 
 </div>
+
+### 🌐 En Devpost
+
+| Hackatón | Proyecto | Estado |
+|---|---|---|
+| **Codegeist 2026** · Atlassian Forge<br/><sub>Apps for Specialized Industries · bono Best Agents (Rovo)</sub> | 💊 **Day Zero** — farmacovigilancia dentro de Jira Service Management: detecta eventos adversos escondidos en solicitudes de soporte (inglés y español, con la cita textual como evidencia), arranca el reloj en el Día 0 con los plazos de FDA, EMA y COFEPRIS, y un agente de Rovo (también por MCP) redacta el seguimiento.<br/>[Devpost](https://devpost.com/software/day-zero-0mgnb8) · [código](https://github.com/franciscodlx/dayzero) · [video](https://youtu.be/A0q2kFvGmGg) | ✅ Entregado · en jueceo |
+| **Twilio Voice AI Hackathon**<br/><sub>Track 1 · The Voice AI Agent</sub> | 📞 **Hablo** — le llamas, le dices en tu idioma qué necesitas y **hace la llamada por ti** en el idioma del otro lado: navega menús, espera, te consulta en una segunda línea si falta un dato y te devuelve el resultado por llamada y SMS. Twilio ConversationRelay + Meta Muse.<br/>[Pruébalo](https://hablo.franciscodlx.dev) · [código](https://github.com/franciscodlx/hablo) | ✅ Terminado · falta activar los números de Twilio |
+| **Open Agentic Web Challenge**<br/><sub>Cognizant · MIT NANDA · Mozilla · AWS</sub> | 🤝 **Lazo** — reencuentro de familias tras desastres: cada albergue y hospital es un sitio agéntico que responde «¿puede estar aquí la persona que describo?» sin publicar su lista; respuestas firmadas, la persona encontrada decide y los menores nunca se revelan.<br/>[código](https://github.com/franciscodlx/lazo) | 🚧 En construcción |
 
 ## 📱 Móvil + IA y open source
 
