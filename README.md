@@ -12,7 +12,7 @@
   <a href="https://franciscodlx.dev"><img src="https://img.shields.io/badge/franciscodlx.dev-05060f?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/franciscodlx/"><img src="https://img.shields.io/badge/LinkedIn-05060f?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
   <a href="mailto:franciscodlx@franciscodlx.dev"><img src="https://img.shields.io/badge/Email-05060f?style=for-the-badge&logo=maildotru&logoColor=22d3ee" alt="Email" /></a>
-  <a href="https://www.npmjs.com/search?q=%40franciscodlxdev"><img src="https://img.shields.io/badge/npm-37_paquetes-05060f?style=for-the-badge&logo=npm&logoColor=22d3ee" alt="37 paquetes en npm" /></a>
+  <a href="https://www.npmjs.com/search?q=%40franciscodlxdev"><img src="https://img.shields.io/badge/npm-41_paquetes-05060f?style=for-the-badge&logo=npm&logoColor=22d3ee" alt="41 paquetes en npm" /></a>
 </p>
 
 📍 Ciudad de México (UTC−6) · 🌎 Remoto con equipos de México y EE. UU. · 🟢 Abierto a roles Tech Lead y proyectos freelance
@@ -32,7 +32,7 @@ const francisco = {
   role: ["Tech Lead", "Senior Full Stack", "AI Engineer"],
   now: "Tech Lead / AI Engineer @ Ansira · Software & AI Engineer @ Helm de México",
   building: ["agentes con MCP", "agentes de voz", "RAG + GraphRAG", "infra en Rust", "apps móviles con IA"],
-  shipping: { npm: 37, githubProjects: 23, hackathonAppsLive: 6 },
+  shipping: { npm: 41, githubProjects: 24, hackathonAppsLive: 8 },
   hackathons: { "Hackatón México (Pey)": "Top 100 🏅", Codegeist: "Day Zero", Twilio: "Hablo", "Open Agentic Web": "Lazo" },
   motto: "Ingeniería sólida + IA = impacto medible en el negocio",
 };
@@ -42,7 +42,7 @@ const francisco = {
 
 <div align="center">
 
-| ⚡ **−35 %** | 🛡️ **99.9 %** | 🐞 **−20 %** | 📦 **37** | 🚀 **+60 %** |
+| ⚡ **−35 %** | 🛡️ **99.9 %** | 🐞 **−20 %** | 📦 **41** | 🚀 **+60 %** |
 |:---:|:---:|:---:|:---:|:---:|
 | tiempo de carga en una app con +50 000 usuarios | disponibilidad en sistemas críticos | fallos en producción con QA automatizado | paquetes open source en npm | transacciones en línea en 6 meses |
 
@@ -97,12 +97,13 @@ Construí cinco apps de pagos CoDi sobre la API de Pey, todas en vivo y con cód
 | Hackatón | Proyecto | Estado |
 |---|---|---|
 | **Codegeist 2026** · Atlassian Forge<br/><sub>Apps for Specialized Industries · bono Best Agents (Rovo)</sub> | 💊 **Day Zero** — farmacovigilancia dentro de Jira Service Management: detecta eventos adversos escondidos en solicitudes de soporte (inglés y español, con la cita textual como evidencia), arranca el reloj en el Día 0 con los plazos de FDA, EMA y COFEPRIS, y un agente de Rovo (también por MCP) redacta el seguimiento.<br/>[Devpost](https://devpost.com/software/day-zero-0mgnb8) · [código](https://github.com/franciscodlx/dayzero) · [video](https://youtu.be/A0q2kFvGmGg) | ✅ Entregado · en jueceo |
-| **Twilio Voice AI Hackathon**<br/><sub>Track 1 · The Voice AI Agent</sub> | 📞 **Hablo** — le llamas, le dices en tu idioma qué necesitas y **hace la llamada por ti** en el idioma del otro lado: navega menús, espera, te consulta en una segunda línea si falta un dato y te devuelve el resultado por llamada y SMS. Twilio ConversationRelay + Meta Muse.<br/>[Pruébalo](https://hablo.franciscodlx.dev) · [código](https://github.com/franciscodlx/hablo) | ✅ Terminado · falta activar los números de Twilio |
-| **Open Agentic Web Challenge**<br/><sub>Cognizant · MIT NANDA · Mozilla · AWS</sub> | 🤝 **Lazo** — reencuentro de familias tras desastres: cada albergue y hospital es un sitio agéntico que responde «¿puede estar aquí la persona que describo?» sin publicar su lista; respuestas firmadas, la persona encontrada decide y los menores nunca se revelan.<br/>[código](https://github.com/franciscodlx/lazo) | 🚧 En construcción |
+| **Twilio Voice AI Hackathon**<br/><sub>Track 1 · The Voice AI Agent</sub> | 📞 **Hablo** — le llamas, le dices en tu idioma qué necesitas y **hace la llamada por ti** en el idioma del otro lado: navega menús, espera, te consulta en una segunda línea si falta un dato y te devuelve el resultado por llamada y SMS. Twilio ConversationRelay + Meta Muse.<br/>[Pruébalo](https://hablo.franciscodlx.dev) · [código](https://github.com/franciscodlx/hablo) | ✅ Terminado · en espera de que Twilio apruebe la cuenta para comprar los 2 números |
+| **Open Agentic Web Challenge**<br/><sub>Cognizant · MIT NANDA · Mozilla · AWS</sub> | 🤝 **Lazo** — reencuentro de familias tras desastres: cada albergue y hospital es un sitio agéntico que responde «¿puede estar aquí la persona que describo?» sin publicar su lista; respuestas firmadas, la persona encontrada decide y los menores nunca se revelan.<br/>[Pruébalo](https://lazo.franciscodlx.dev) · [código](https://github.com/franciscodlx/lazo) | ✅ Terminado · en producción |
 
 ## 📱 Móvil + IA y open source
 
 - 🔐 [**Social Login multiplataforma**](https://github.com/franciscodlx/rn-social-login) — OAuth 2.0 + PKCE con navegador del sistema y cero secrets en la app, para [React Native](https://github.com/franciscodlx/rn-social-login), [Flutter](https://github.com/franciscodlx/flutter_social_login), [Capacitor](https://github.com/franciscodlx/capacitor-social-login), [NativePHP](https://github.com/franciscodlx/nativephp-social-login), [NativeScript](https://github.com/franciscodlx/nativescript-social-login) y [Vue Native](https://github.com/franciscodlx/vue-native-social-login). Módulos nativos en Swift y Kotlin.
+- 👓 [**Meta Glasses multiplataforma**](https://github.com/franciscodlx/rn-meta-glasses) — lentes Ray-Ban Meta (Meta Wearables DAT) con el mismo contrato en iOS y Android: registro con Meta AI, cámara, fotos, vista en vivo y lentes simulados. Para [React Native](https://github.com/franciscodlx/rn-meta-glasses), [Flutter](https://github.com/franciscodlx/flutter_meta_glasses), [Capacitor](https://github.com/franciscodlx/capacitor-meta-glasses), [NativeScript](https://github.com/franciscodlx/nativescript-meta-glasses), [NativePHP](https://github.com/franciscodlx/nativephp-meta-glasses) y [Vue Native](https://github.com/franciscodlx/vue-native-meta-glasses); publicadas en npm, pub.dev y Packagist.
 - 🕶️ [**FieldVision**](https://github.com/franciscodlx/fieldvision) — asistente de campo manos libres con lentes Ray-Ban Meta: foto o video → IA de visión → diagnóstico por voz.
 - 👁️ [**Lensify Vision**](https://github.com/franciscodlx/lensify-vision) — detección de objetos, OCR y segmentación con SAM 3.1 en el iPhone.
 - 🔤 [**Lexia**](https://github.com/franciscodlx/lexia) — juego de palabras diario y bilingüe con Modo IA que genera palabras y pistas.
