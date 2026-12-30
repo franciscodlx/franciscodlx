@@ -32,8 +32,8 @@ const francisco = {
   role: ["Tech Lead", "Senior Full Stack", "AI Engineer"],
   now: "Tech Lead / AI Engineer @ Ansira · Software & AI Engineer @ Helm de México",
   building: ["agentes con MCP", "agentes de voz", "RAG + GraphRAG", "infra en Rust", "apps móviles con IA"],
-  shipping: { npm: 41, githubProjects: 24, hackathonAppsLive: 8 },
-  hackathons: { "Hackatón México (Pey)": "Top 100 🏅", Codegeist: "Day Zero", Twilio: "Hablo", "Open Agentic Web": "Lazo" },
+  shipping: { npm: 41, githubProjects: 26, hackathonAppsLive: 10 },
+  hackathons: { "Hackatón México (Pey)": "Top 100 🏅", Codegeist: "Day Zero", Twilio: "Hablo", "Open Agentic Web": "Lazo", "Cloud9 × JetBrains": "Same Page", "AWS Amplify": "Inkmerge" },
   motto: "Ingeniería sólida + IA = impacto medible en el negocio",
 };
 ```
@@ -92,13 +92,15 @@ Construí cinco apps de pagos CoDi sobre la API de Pey, todas en vivo y con cód
 
 </div>
 
-### 🌐 En Devpost
+### 🌐 En Devpost y AWS Builder Center
 
 | Hackatón | Proyecto | Estado |
 |---|---|---|
 | **Codegeist 2026** · Atlassian Forge<br/><sub>Apps for Specialized Industries · bono Best Agents (Rovo)</sub> | 💊 **Day Zero** — farmacovigilancia dentro de Jira Service Management: detecta eventos adversos escondidos en solicitudes de soporte (inglés y español, con la cita textual como evidencia), arranca el reloj en el Día 0 con los plazos de FDA, EMA y COFEPRIS, y un agente de Rovo (también por MCP) redacta el seguimiento.<br/>[Devpost](https://devpost.com/software/day-zero-0mgnb8) · [código](https://github.com/franciscodlx/dayzero) · [video](https://youtu.be/A0q2kFvGmGg) | ✅ Entregado · en jueceo |
-| **Twilio Voice AI Hackathon**<br/><sub>Track 1 · The Voice AI Agent</sub> | 📞 **Hablo** — le llamas, le dices en tu idioma qué necesitas y **hace la llamada por ti** en el idioma del otro lado: navega menús, espera, te consulta en una segunda línea si falta un dato y te devuelve el resultado por llamada y SMS. Twilio ConversationRelay + Meta Muse.<br/>[Pruébalo](https://hablo.franciscodlx.dev) · [código](https://github.com/franciscodlx/hablo) | ✅ Terminado · en espera de que Twilio apruebe la cuenta para comprar los 2 números |
-| **Open Agentic Web Challenge**<br/><sub>Cognizant · MIT NANDA · Mozilla · AWS</sub> | 🤝 **Lazo** — reencuentro de familias tras desastres: cada albergue y hospital es un sitio agéntico que responde «¿puede estar aquí la persona que describo?» sin publicar su lista; respuestas firmadas, la persona encontrada decide y los menores nunca se revelan.<br/>[Pruébalo](https://lazo.franciscodlx.dev) · [código](https://github.com/franciscodlx/lazo) | ✅ Terminado · en producción |
+| **Twilio Voice AI Hackathon**<br/><sub>Track 1 · The Voice AI Agent</sub> | 📞 **Hablo** — le llamas, le dices en tu idioma qué necesitas y **hace la llamada por ti** en el idioma del otro lado: navega menús, espera, te consulta en una segunda línea si falta un dato y te devuelve el resultado por llamada y SMS. Twilio ConversationRelay + Meta Muse.<br/>[Pruébalo](https://hablo.franciscodlx.dev) · [código](https://github.com/franciscodlx/hablo) | 📨 Enviado · en jueceo |
+| **Open Agentic Web Challenge**<br/><sub>Cognizant · MIT NANDA · Mozilla · AWS</sub> | 🤝 **Lazo** — reencuentro de familias tras desastres: cada albergue y hospital es un sitio agéntico que responde «¿puede estar aquí la persona que describo?» sin publicar su lista; respuestas firmadas, la persona encontrada decide y los menores nunca se revelan.<br/>[Pruébalo](https://lazo.franciscodlx.dev) · [código](https://github.com/franciscodlx/lazo) | 📨 Enviado · en jueceo |
+| **Sky's The Limit 2026** · Cloud9 × JetBrains<br/><sub>Categoría 2 · League of Legends</sub> | 🎮 **Same Page** — congela un momento de la partida, los cinco jugadores responden a solas desde su celular y el coach ve dónde se dividiría el equipo antes de que pase en el escenario; escenas reales de partidos de Cloud9 con datos de GRID, hecho con WebStorm + Air.<br/>[Pruébalo](https://samepage.franciscodlx.dev) · [código](https://github.com/franciscodlx/same-page) | 🚧 En desarrollo · ya en línea |
+| **Amplify your Ideas** · AWS Builder Center<br/><sub>AWS Amplify Gen 3</sub> | 🖋️ **Inkmerge** — tu hoja impresa es una rama: imprimes registros, escribes con pluma, tomas una foto y se combina con un merge de tres vías contra lo que cambió mientras tanto; los conflictos reales esperan a una persona junto a la imagen de la tinta.<br/>[Pruébalo](https://inkmerge.amplify.app) · [código](https://github.com/franciscodlx/inkmerge) | 🚧 En desarrollo · ya en línea |
 
 ## 📱 Móvil + IA y open source
 
